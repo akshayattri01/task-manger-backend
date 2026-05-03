@@ -35,6 +35,11 @@ app.get('/api/health', (_req, res) => {
   res.json({ status: 'ok', service: 'team-task-manager-api' });
 });
 
+app.get("/", (req, res) => {
+  res.send("API is running...");
+});
+
+
 app.use('/api/auth', authRoutes);
 app.use('/api/users', userRoutes);
 app.use('/api/projects', projectRoutes);
