@@ -181,3 +181,16 @@ Add screenshots after deployment:
 - `screenshots/admin-dashboard.png`
 - `screenshots/task-list.png`
 - `screenshots/project-list.png`
+How to Run Project:
+
+1. Clone repository:
+   git clone https://github.com/akshayattri01/task-manager-backend
+
+2. Install dependencies:
+   npm install
+
+3. Start server:
+   npm start
+
+4. Open API:
+   http://tramway.proxy.rlwy.net:51428/api/health
